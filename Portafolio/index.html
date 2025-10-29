@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Portafolio - Equipo Universal</title>
+  <link rel="stylesheet" href="style.css" />
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Navegación -->
+  <nav class="navbar">
+    <div class="logo">ESTUDIANTES IC.</div>
+    <ul class="nav-links">
+      <li><a href="#equipo">Nosotros</a></li>
+      <li><a href="#proyecto">Proyecto</a></li>
+      <li><a href="#contacto">Contacto</a></li>
+    </ul>
+  </nav>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>¡Conoce a nuestro equipo!</h1>
+    <p>3 estudiantes apasionados por la tecnología, el diseño y la innovación.</p>
+  </section>
+
+  <!-- Equipo -->
+  <section id="equipo" class="team-section">
+    <h2>Nuestros Integrantes</h2>
+    <div class="title-divider"></div>
+    <div class="cards-container">
+
+      <!-- Danny Luis Aliaga Meza -->
+      <div class="card" data-id="danny">
+        <img src="fotos/danny.jpg" alt="Danny Luis Aliaga Meza">
+        <h3>Danny Luis Aliaga Meza</h3>
+        <div class="role">Desarrollador Frontend</div>
+        <p>Estudiante de Desarrollo de Sistemas, con aprendizaje en HTML, CSS y JavaScript, le gusta crear interfaces intuitivas y atractivas.</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <button class="btn-primary toggle-details">Ver más</button>
+        <div class="details" style="display: none;">
+          <div class="detail-item"><strong>Edad:</strong> 29 años</div>
+          <div class="detail-item"><strong>Lugar de residencia:</strong> Satipo, Perú</div>
+          <div class="detail-item"><strong>Correo:</strong> i2512852@continental.edu.pe</div>
+          <div class="detail-item"><strong>Fecha de nacimiento:</strong> 24 de septiembre</div>
+          <div class="detail-item"><strong>Estudios:</strong> Desarrollo de Sistemas de Información - IC</div>
+          <div class="detail-item"><strong>Intereses:</strong> Diseño web, accesibilidad, UI/UX, JavaScript, React</div>
+        </div>
+      </div>
+
+      <!-- Hector Daniel Anco Cuellar -->
+      <div class="card" data-id="hector">
+        <img src="fotos/Hector.png" alt="Hector Daniel Anco Cuellar">
+        <h3>Hector Daniel Anco Cuellar</h3>
+        <div class="role">Desarrollador Backend</div>
+        <p>Estudiante de Desarrollo de Sistemas. Le apasiona construir sistemas escalables y seguros. Ha participado en eventos y proyectos open source. ¡Un crack en la terminal!</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <button class="btn-primary toggle-details">Ver más</button>
+        <div class="details" style="display: none;">
+          <div class="detail-item"><strong>Edad:</strong> 29 años</div>
+          <div class="detail-item"><strong>Lugar de residencia:</strong> Huancayo, Perú</div>
+          <div class="detail-item"><strong>Correo:</strong> i2512929@continental.edu.pe</div>
+          <div class="detail-item"><strong>Fecha de nacimiento:</strong> 10 de Octubre</div>
+          <div class="detail-item"><strong>Estudios:</strong> Desarrollo de Sistemas de Información - IC</div>
+          <div class="detail-item"><strong>Intereses:</strong> Node.js, Python, SQL, Docker</div>
+        </div>
+      </div>
+
+      <!-- Anderson Freddy Palacin Laura -->
+      <div class="card" data-id="anderson">
+        <img src="fotos/anderson.png" alt="Anderson Freddy Palacin Laura">
+        <h3>Anderson Freddy Palacin Laura</h3>
+        <div class="role">Desarrollador Backend</div>
+        <p>Estudiante de Desarrollo de Sistemas encargado de integrar, desplegar y asegurar la calidad del software. Su lema: "Si no está automatizado, no está terminado".</p>
+        <div class="social-icons">
+          <a href="#"><i class="fab fa-facebook"></i></a>
+          <a href="#"><i class="fab fa-linkedin"></i></a>
+          <a href="#"><i class="fab fa-github"></i></a>
+        </div>
+        <button class="btn-primary toggle-details">Ver más</button>
+        <div class="details" style="display: none;">
+          <div class="detail-item"><strong>Edad:</strong> 21 años</div>
+          <div class="detail-item"><strong>Lugar de residencia:</strong> Huancayo, Perú</div>
+          <div class="detail-item"><strong>Correo:</strong> i2513096@continental.edu.pe</div>
+          <div class="detail-item"><strong>Fecha de nacimiento:</strong> 20 de Noviembre</div>
+          <div class="detail-item"><strong>Estudios:</strong> Desarrollo de Sistemas de Información - IC</div>
+          <div class="detail-item"><strong>Intereses:</strong> CI/CD, Jenkins, Docker, pruebas automatizadas</div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+ <!-- Proyecto Futuro -->
+<section id="proyecto" class="project-section">
+  <h2>Nuestro Proyecto 2025</h2>
+  <div class="title-divider"></div>
+  <p>Desarrollaremos una Pagina Web para el Control de Inventario de la Empresa Novacentro Servicios Integrales SAC Huancayo - 2025 (Melaminas)</p>
+
+  <!-- Contenedor del proyecto con logo y botón -->
+  <div class="project-card">
+    <img src="fotos/logo.jpg" alt="Logo Universal" class="project-logo">
+    <a href="https://melaminas.netlify.app/" target="_blank" class="project-button">
+      Proyecto en Proceso
+    </a>
+  </div>
+
+  <!-- Nuevas imágenes del proyecto real -->
+  <div class="project-images-container">
+    <div class="project-image-box">
+      <img src="img/inicio.png" alt="Página Principal del Proyecto">
+      <div class="image-caption">Página de inicio del sitio web</div>
+    </div>
+    <div class="project-image-box">
+      <img src="img/Catalogo.png" alt="Sección de Productos - Melaminas">
+      <div class="image-caption">Catálogo de melaminas disponibles</div>
+    </div>
+  </div>
+
+</section>
+
+<!-- Contacto -->
+<section id="contacto" class="contact-section">
+  <h2>Contáctanos</h2>
+  <div class="contact-divider"></div>
+
+  <div class="contact-container">
+    <!-- Información de contacto -->
+    <div class="contact-info">
+      <h3>¿Listo para comenzar tu proyecto?</h3>
+      <p>Estamos aquí para ayudarte con asesoría personalizada, cotizaciones y soporte técnico.</p>
+
+      <div class="contact-item">
+        <i class="fas fa-phone-alt"></i>
+        <span><strong>Teléfono:</strong> +51 946 625 216</span>
+      </div>
+
+      <div class="contact-item">
+        <i class="fas fa-envelope"></i>
+        <span><strong>Email:</strong> info@estudiantes.com</span>
+      </div>
+
+      <div class="contact-item">
+        <i class="fas fa-map-marker-alt"></i>
+        <span><strong>Dirección:</strong> Huancayo 2025</span>
+      </div>
+
+      <a href="https://wa.me/51946625216" target="_blank" class="whatsapp-btn">
+        <i class="fab fa-whatsapp"></i> Escríbenos por WhatsApp
+      </a>
+    </div>
+
+    <!-- Formulario -->
+    <form id="contactForm" class="contact-form">
+      <div class="form-group">
+        <input type="text" placeholder="Tu nombre completo" required>
+      </div>
+      <div class="form-group">
+        <input type="email" placeholder="Tu correo electrónico" required>
+      </div>
+      <div class="form-group">
+        <input type="tel" placeholder="Tu número de teléfono" required>
+      </div>
+      <div class="form-group">
+        <textarea placeholder="Cuéntanos sobre tu proyecto..." rows="5" required></textarea>
+      </div>
+      <button type="submit" class="submit-btn">Enviar Mensaje</button>
+    </form>
+  </div>
+</section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Estudiantes IC. Todos los derechos reservados.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
